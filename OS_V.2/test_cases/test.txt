@@ -1,0 +1,44 @@
+# Sample Test Cases
+
+## Test Case 1 — Mixed Arrival Times
+
+| Process | Arrival Time | Burst Time | Priority |
+| ------- | ------------ | ---------- | -------- |
+| P1      | 0            | 7          | 3        |
+| P2      | 2            | 4          | 1        |
+| P3      | 4            | 1          | 4        |
+| P4      | 5            | 4          | 2        |
+| P5      | 7            | 2          | 2        |
+
+**Purpose:**
+Tests both algorithms with different arrival times and priorities to observe preemption behavior and scheduling fairness.
+
+---
+
+## Test Case 2 — High Priority Interruption
+
+| Process | Arrival Time | Burst Time | Priority |
+| ------- | ------------ | ---------- | -------- |
+| P1      | 0            | 10         | 1        |
+| P2      | 1            | 2          | 4        |
+| P3      | 2            | 6          | 2        |
+| P4      | 3            | 1          | 5        |
+| P5      | 4            | 8          | 1        |
+
+**Purpose:**
+Demonstrates how Priority Scheduling favors urgent processes, while SJF focuses on shorter burst times.
+
+---
+
+## Test Case 3 — Simultaneous Arrival
+
+| Process | Arrival Time | Burst Time | Priority |
+| ------- | ------------ | ---------- | -------- |
+| P1      | 0            | 3          | 1        |
+| P2      | 0            | 2          | 1        |
+| P3      | 0            | 9          | 4        |
+| P4      | 0            | 4          | 2        |
+| P5      | 0            | 1          | 1        |
+
+**Purpose:**
+Evaluates scheduler behavior when all processes arrive at the same time and checks tie-breaking conditions.
